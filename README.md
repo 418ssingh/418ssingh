@@ -1,16 +1,21 @@
-## Hi there 👋
+# Shubham Singh — Quant Developer & AI/ML Engineer
 
-<!--
-**418ssingh/418ssingh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building at the intersection of **quantitative finance** and **machine learning**.
 
-Here are some ideas to get you started:
+## What I Build
+- 🚀 Low-latency trading systems (sub-8ms, 50K+ msg/sec)
+- 📈 ML-based systematic strategies (Random Forest, walk-forward validation)
+- 🤖 Currently adding: Deep Learning • NLP • Agentic AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+Python • Pandas • NumPy • Scikit-learn • Streamlit • Plotly  
+Broker APIs: Interactive Brokers • Zerodha • Finvasia
+
+## Featured Projects
+| Project | Description |
+|---|---|
+| [nano-trader](https://github.com/418ssingh/nano-trader) | Sub-8ms IB trading SDK |
+| [QUANT](https://github.com/418ssingh/QUANT) | ML equity strategy — 47% OOS accuracy |
+| [backtesting_strategies](https://github.com/418ssingh/backtesting_strategies) | Systematic backtesting framework |
+
+📫 418ssingh@gmail.com | Open to roles in AI/ML & Quant Trading

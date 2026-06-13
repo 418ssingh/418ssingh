@@ -1,4 +1,4 @@
-# Shubham Singh — Quant Developer & AI/ML Engineer
+# Shubham Singh — Quant Developer/Analyst
 
 Building at the intersection of **quantitative finance** and **machine learning**.
 
